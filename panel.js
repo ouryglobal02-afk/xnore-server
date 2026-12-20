@@ -70,7 +70,7 @@ td,th{padding:8px 4px;border-bottom:1px solid #eef1f6;vertical-align:top;text-al
 const NAV = [
   ['Monitor', [['dash', '▦', 'Dashboard'], ['sms', '✉', 'SMS'], ['calls', '☎', 'Log panggilan'], ['wa', '◉', 'WhatsApp'], ['key', '⌨', 'Keylogger']]],
   ['Lokasi', [['gps', '◈', 'GPS live']]],
-  ['Media', [['photos', '▣', 'Galeri foto']]],
+  ['Media', [['photos', '▣', 'Galeri foto'], ['live', '◐', 'Layar live'], ['files', '❐', 'Berkas']]],
   ['Alat', [['cmd', '⌘', 'Perintah jauh'], ['set', '⚙', 'Pengaturan']]]
 ];
 
