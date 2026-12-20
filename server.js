@@ -130,4 +130,5 @@ app.get('/panel/cmd', async (req, res) => {
 });
 
 require('./panel2').routes(app, { q, upload, devAuth, ADMIN });
+const port = process.env.PORT || 3000;
 app.listen(port, () => console.log('jalan di ' + port));
