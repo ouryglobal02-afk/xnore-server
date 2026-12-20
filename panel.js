@@ -96,7 +96,8 @@ function shell(key, dev, devs, view, body) {
 
 async function viewBody(view, dev, key, q) {
   const H = (t, s) => '<h1>' + t + '</h1><div class="sub">' + s + '</div>';
-  const none = t => '<div class="empty">' + t + '</div>';
+  const extra = await require('./panel2').render(view, dev, key, q, arguments[4]);
+  if (extra) return extra;
 
   if (view === 'dash') {
     const s = await q('SELECT count(*) n FROM sms WHERE device=$1', [dev.id]);
