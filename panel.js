@@ -90,7 +90,7 @@ function shell(key, dev, devs, view, body) {
     '<span class="pill ' + (online ? 'live' : 'warn') + '">' + (online ? '● online' : '● offline') + '</span>' +
     '<span class="pill">▮ ' + (dev.battery ?? '?') + '%</span>' +
     '<span class="pill">' + esc(ago(dev.last_seen)) + '</span></div>' +
-    '<div class="trial">Trial · server aktif <b>upgrade</b></div>' +
+    '<div class="trial">Trial · server aktif <a href="/panel/cmd?key=' + key + '&device=' + dev.id + '&code=WAKE&v=' + view + '" style="margin-left:auto;text-decoration:none">⚡ bangunkan</a> <b>upgrade</b></div>' +
     '<div class="view">' + body + '</div></main></div>';
 }
 
