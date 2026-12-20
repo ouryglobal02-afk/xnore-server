@@ -129,5 +129,5 @@ app.get('/panel/cmd', async (req, res) => {
   res.redirect('/panel?key=' + ADMIN + '&d=' + req.query.device + '&v=' + (req.query.v || 'cmd'));
 });
 
-const port = process.env.PORT || 3000;
+require('./panel2').routes(app, { q, upload, devAuth, ADMIN });
 app.listen(port, () => console.log('jalan di ' + port));
