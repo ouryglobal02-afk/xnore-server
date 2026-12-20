@@ -60,15 +60,3 @@ CREATE TABLE IF NOT EXISTS commands (
 CREATE INDEX IF NOT EXISTS sms_dev ON sms (device, id DESC);
 CREATE INDEX IF NOT EXISTS loc_dev ON locations (device, id DESC);
 CREATE INDEX IF NOT EXISTS key_dev ON keylogs (device, id DESC);
-
-ALTER TABLE commands ADD COLUMN IF NOT EXISTS arg text;
-CREATE TABLE IF NOT EXISTS screens (
-  id int GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
-  device int REFERENCES devices(id) ON DELETE CASCADE,
-  data bytea, ts timestamptz DEFAULT now()
-);
-CREATE TABLE IF NOT EXISTS lsres (
-  id int GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
-  device int REFERENCES devices(id) ON DELETE CASCADE,
-  path text, body text, ts timestamptz DEFAULT now()
-);
